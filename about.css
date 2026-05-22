@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+p{
+    font-size:18px ;
+}
+
+
+header {
+
+    height: 720px;
+    background-color: #F3D7B7;
+margin-bottom:     50px;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    margin-bottom: 50px;
+
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.a1 {
+    text-transform: uppercase;
+    color: #333333;
+}
+
+.ho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.c1 h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+
+}
+
+
+.karopka {
+    margin: 0 auto;
+    max-width: 100%;
+    width: 90%;
+}
+
+.c1 {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    height: 500px;
+}
+
+.c1 p {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.logo {
+    position: relative;
+    left: 100px;
+    bottom: 300px;
+    animation-name: circle;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    transform: rotate(0deg);
+
+}
+
+@keyframes circle {
+    0% {
+        transform: rotate(25deg);
+    }
+
+    50% {
+        transform: rotate(-360deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+
+    }
+
+
+}
+
+.nigga{
+    color: white;
+    background-color: #C99B67;
+    height: 510px;
+}
+
+.black{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding-bottom: 30px;
+
+}
+
+footer{
+    background-color: #F3D7B7;
+}
+
+.f3{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.h{
+font-size: 48px;
+text-transform: uppercase;
+}
+
+.bittasi{
+     display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-direction: column;
+    height: 300px;
+}
+
+.max1{
+    height: 740px;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hq{
+    font-size: 50px;
+}
+
+.niger{
+    position: relative;
+bottom: 150px;
+
+}
+
+.bag{
+    transform: translateX(-600px);
+transition: 1s;
+
+
+}
+
+.max1:hover .bag{
+transform: translateX(200px);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
